@@ -1677,7 +1677,7 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/keboola/docker-bundle",
-                "reference": "e22f33b24f8ea30d1a77140e153e13a0591f6920"
+                "reference": "3782aea36680607096267ee3cf5c606265516c2c"
             },
             "require": {
                 "ext-json": "*",
@@ -1692,7 +1692,7 @@
                 "keboola/output-mapping": "^27.12",
                 "keboola/php-temp": "^2.0",
                 "keboola/php-utils": "^5.0",
-                "keboola/staging-provider": "^12.2.1",
+                "keboola/staging-provider": "^12.2.1 || ^13.0",
                 "keboola/storage-api-client": "^18.2.3",
                 "keboola/storage-api-php-client-branch-wrapper": "^7.0",
                 "monolog/monolog": "^2.5",
@@ -1769,7 +1769,7 @@
                 }
             ],
             "description": "Component for running Docker images in KBC",
-            "time": "2026-10-15T05:50:49+00:00"
+            "time": "2026-12-04T14:25:58+00:00"
         },
         {
             "name": "keboola/gelf-server",
@@ -2045,16 +2045,16 @@
         },
         {
             "name": "keboola/job-queue-job-configuration",
-            "version": "3.9.0",
+            "version": "3.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/keboola/job-queue-job-configuration.git",
-                "reference": "76dfec72159d0902324315ef20ce195b14c53e23"
+                "reference": "0570e05293c6c4e8bfb84b8624b0d9074c9ab1c1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/keboola/job-queue-job-configuration/zipball/76dfec72159d0902324315ef20ce195b14c53e23",
-                "reference": "76dfec72159d0902324315ef20ce195b14c53e23",
+                "url": "https://api.github.com/repos/keboola/job-queue-job-configuration/zipball/0570e05293c6c4e8bfb84b8624b0d9074c9ab1c1",
+                "reference": "0570e05293c6c4e8bfb84b8624b0d9074c9ab1c1",
                 "shasum": ""
             },
             "require": {
@@ -2063,7 +2063,7 @@
                 "keboola/common-exceptions": "^1.2",
                 "keboola/input-mapping": "^23.2",
                 "keboola/output-mapping": "^27.12",
-                "keboola/staging-provider": "^12.3",
+                "keboola/staging-provider": "^12.3 || ^13.0",
                 "keboola/storage-api-client": "^18.2.5",
                 "php": "^8.2",
                 "psr/log": "^3.0",
@@ -2090,9 +2090,10 @@
             ],
             "support": {
                 "issues": "https://github.com/keboola/job-queue-job-configuration/issues",
-                "source": "https://github.com/keboola/job-queue-job-configuration/tree/3.9.0"
+                "source": "https://github.com/keboola/job-queue-job-configuration/tree/3.10.0"
             },
-            "time": "2026-10-14T19:51:29+00:00"
+            "time": "2026-12-04T10:11:43+00:00",
+            "published-time": "2026-12-04T10:13:44+00:00"
         },
         {
             "name": "keboola/kbc-manage-api-php-client",
@@ -2968,20 +2969,21 @@
         },
         {
             "name": "keboola/staging-provider",
-            "version": "12.3.0",
+            "version": "13.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/keboola/staging-provider.git",
-                "reference": "9184bdfa43f19c50ea48290e340d88cd862c40f6"
+                "reference": "68ab8ed0295e2753e4208888309f92ca5b075464"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/keboola/staging-provider/zipball/9184bdfa43f19c50ea48290e340d88cd862c40f6",
-                "reference": "9184bdfa43f19c50ea48290e340d88cd862c40f6",
+                "url": "https://api.github.com/repos/keboola/staging-provider/zipball/68ab8ed0295e2753e4208888309f92ca5b075464",
+                "reference": "68ab8ed0295e2753e4208888309f92ca5b075464",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
+                "keboola/common-exceptions": "^1.2",
                 "keboola/key-generator": "*@dev",
                 "keboola/storage-api-client": "^18.1",
                 "keboola/storage-api-php-client-branch-wrapper": "^7.0",
@@ -3016,9 +3018,10 @@
                 "staging-provider"
             ],
             "support": {
-                "source": "https://github.com/keboola/staging-provider/tree/12.3.0"
+                "source": "https://github.com/keboola/staging-provider/tree/13.0.0"
             },
-            "time": "2026-07-23T19:20:11+00:00"
+            "time": "2026-12-01T11:28:52+00:00",
+            "published-time": "2026-12-04T08:55:32+00:00"
         },
         {
             "name": "keboola/storage-api-client",
