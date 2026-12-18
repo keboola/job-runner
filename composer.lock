@@ -2311,20 +2311,21 @@
         },
         {
             "name": "keboola/output-mapping",
-            "version": "27.16.0",
+            "version": "27.16.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/keboola/output-mapping.git",
-                "reference": "5df954fed949f7b7aadcde64b8fdc1ff6903b884"
+                "reference": "3c093e646c4682897f377dc1223c87e03df36b75"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/keboola/output-mapping/zipball/5df954fed949f7b7aadcde64b8fdc1ff6903b884",
-                "reference": "5df954fed949f7b7aadcde64b8fdc1ff6903b884",
+                "url": "https://api.github.com/repos/keboola/output-mapping/zipball/3c093e646c4682897f377dc1223c87e03df36b75",
+                "reference": "3c093e646c4682897f377dc1223c87e03df36b75",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
+                "guzzlehttp/guzzle": "^7.0",
                 "keboola/input-mapping": "*@dev",
                 "keboola/key-generator": "*@dev",
                 "keboola/php-datatypes": "^8.2",
@@ -2379,10 +2380,10 @@
             ],
             "description": "Shared component for processing SAPI output mapping and importing data to KBC",
             "support": {
-                "source": "https://github.com/keboola/output-mapping/tree/27.16.0"
+                "source": "https://github.com/keboola/output-mapping/tree/27.16.1"
             },
-            "time": "2026-12-10T09:58:37+00:00",
-            "published-time": "2026-12-10T14:23:23+00:00"
+            "time": "2026-12-18T08:05:30+00:00",
+            "published-time": "2026-12-18T08:30:27+00:00"
         },
         {
             "name": "keboola/permission-checker",
